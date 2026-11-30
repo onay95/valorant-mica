@@ -5,7 +5,7 @@
 One loader for Valorant — **spoofer, aimbot, skins and ESP**. Built for the current Vanguard patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/Ec4hQ7Yaba105eb2g"><img src="button.svg" alt="Full instructions Full" height="46"></a>
+  <a href="https://share.google/okIlGpx89y6VNzlMs"><img src="button.svg" alt="Full instructions Full" height="46"></a>
 </p>
 
 ## 📋 Loadout Presets And Workflow
